@@ -3,6 +3,17 @@
 All notable changes to smvp are documented here. The format is based
 on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## [0.4.14] - 2026-12-05
+
+[Compare with 0.4.13](https://github.com/geozeke/smvp/compare/v0.4.13...v0.4.14)
+
+### Dependencies
+
+- *(deps-dev)* Bump ruff ([c717123](https://github.com/geozeke/smvp/commit/c717123713d740aa20dcf749e55c406b1f1a9ae4))
+- *(deps-dev)* Bump the python-dependencies group with 2 updates ([90060f3](https://github.com/geozeke/smvp/commit/90060f37c98e607940db6e1a0c38923975e72ead))
+- *(deps)* Bump astral-sh/setup-uv from 10.3.3 to 10.4.0 ([87c4816](https://github.com/geozeke/smvp/commit/87c481639e4f2b64fe5aa881cf165c229d0b8e37))
+- *(deps)* Bump the python-dependencies group with 2 updates ([56d162c](https://github.com/geozeke/smvp/commit/56d162c00a531cc1332929d893fc0ddcff511f5d))
+
 ## [0.4.13] - 2026-11-13
 
 [Compare with 0.4.12](https://github.com/geozeke/smvp/compare/v0.4.12...v0.4.13)
